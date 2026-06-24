@@ -1,0 +1,44 @@
+# === Orquestación de agentes ===
+langgraph>=1.0
+langchain>=1.0
+langchain-core>=1.0
+langchain-community>=0.2.0
+
+# === LLM gateway ===
+litellm
+langchain-litellm
+
+# === LLM providers (requeridos por LiteLLM) ===
+anthropic
+openai
+
+# === Embeddings local ===
+nomic
+sentence-transformers
+
+# === Datos de mercado ===
+py-clob-client
+websockets
+aiohttp
+
+# === Scraping de noticias ===
+scrapling
+playwright  # para DynamicFetcher (instalar chromium: playwright install chromium)
+
+# === Bases de datos ===
+duckdb
+lancedb
+pyarrow     # requerido por lancedb
+
+# === Bot Telegram ===
+aiogram>=3.0
+
+# === Config y utilidades ===
+pydantic>=2.0
+pydantic-settings
+python-dotenv
+loguru
+
+# === Testing ===
+pytest
+pytest-asyncio
